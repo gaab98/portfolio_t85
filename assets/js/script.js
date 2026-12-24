@@ -48,7 +48,7 @@ async function getAboutGithub(){
               <!-- Links -->
               <div class="buttons-container">
                 <a href="${perfil.html_url}" target="_blank" class="botao">GitHub</a>
-                <a href="https://drive.google.com/file/d/1JEAG5LyL3JPnoHp2xo4iZywqidEl_zlh/view?usp=sharing" target="_blank" class="botao-outline">Currículo</a>
+                <a href="https://drive.google.com/file/d/1z73-xroRXaww7khK3HzY7NTK4S3QX0N4/view?usp=drive_link" target="_blank" class="botao-outline">Currículo</a>
               </div>
 
               <!-- Dados - Repósitório Github -->

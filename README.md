@@ -61,7 +61,7 @@ O projeto consome dados dinâmicos da **API do GitHub**, permitindo que informa�
 - **CSS3**: Estilização, layout responsivo e animações
 - **JavaScript (ES6+)**: Interatividade, consumo de APIs e validações
 - **Swiper.js**: Carrossel de projetos responsivo
-- **Fom Submit:** Serviço de envio de e-mails via formulário HTML
+- **Form Submit:** Serviço de envio de e-mails via formulário HTML
 - **GitHub API**: Fonte dinâmica de dados do perfil e repositórios
  
 ------
